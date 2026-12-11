@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Poppins", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --color-boticario-magenta: #D83292;
+  --color-boticario-wine: #981B32;
+  --color-boticario-purple: #59354E;
+  --color-boticario-emerald: #00A878;
+  --color-boticario-petrol: #006B63;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: "Poppins", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background-color: #160915;
+    color: #ffffff;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    -webkit-tap-highlight-color: transparent;
+    text-rendering: optimizeLegibility;
+  }
+}
+
+@keyframes ambientDrift {
+  0% {
+    transform: translate3d(-2%, -1.5%, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(2%, 1.5%, 0) scale(1.04);
+  }
+  100% {
+    transform: translate3d(-1.5%, 2%, 0) scale(1.02);
+  }
+}
+
+@keyframes ambientDriftReverse {
+  0% {
+    transform: translate3d(2%, 1.5%, 0) scale(1.02);
+  }
+  50% {
+    transform: translate3d(-2%, -1%, 0) scale(1);
+  }
+  100% {
+    transform: translate3d(1.5%, -2%, 0) scale(1.04);
+  }
+}
+
+@keyframes ctaShimmer {
+  0% {
+    transform: translateX(-140%) skewX(-20deg);
+    opacity: 0;
+  }
+  18% {
+    opacity: 0.24;
+  }
+  42% {
+    transform: translateX(240%) skewX(-20deg);
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(240%) skewX(-20deg);
+    opacity: 0;
+  }
+}
+
+@keyframes avatarRingGlow {
+  0%,
+  100% {
+    opacity: 0.72;
+  }
+  50% {
+    opacity: 0.96;
+  }
+}
+
+.animate-ambient-drift {
+  animation: ambientDrift 24s ease-in-out infinite alternate;
+}
+
+.animate-ambient-drift-reverse {
+  animation: ambientDriftReverse 28s ease-in-out infinite alternate;
+}
+
+.animate-cta-shimmer {
+  animation: ctaShimmer 6.5s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+.animate-avatar-glow {
+  animation: avatarRingGlow 5s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-ambient-drift,
+  .animate-ambient-drift-reverse,
+  .animate-cta-shimmer,
+  .animate-avatar-glow {
+    animation: none !important;
+  }
+}

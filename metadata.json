@@ -1,0 +1,6 @@
+{
+  "name": "Espaço do Revendedor Grupo Boticário — Jataí – GO",
+  "description": "Página oficial de links do Espaço do Revendedor Grupo Boticário de Jataí – GO. Seja um revendedor, fale pelo WhatsApp ou trace sua rota até nossa unidade.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
